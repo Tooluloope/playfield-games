@@ -1,0 +1,2 @@
+*.pck binary -delta
+*.cover binary
